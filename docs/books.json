@@ -1122,6 +1122,23 @@
     "added": "2026-10-31"
   },
   {
+    "id": "lonesome-dove",
+    "title": "Lonesome Dove",
+    "author": "Larry McMurtry",
+    "authorSort": "McMurtry, Larry",
+    "publisher": "Pocket Books",
+    "year": "1985",
+    "series": "Lonesome Dove",
+    "seriesNo": "3",
+    "isbn": "0-671-62324-9",
+    "price": "$4.95",
+    "format": "Mass-market paperback",
+    "notes": "Pulitzer Prize winner.",
+    "summary": "Two retired Texas Rangers, Gus McCrae and Woodrow Call, set out to drive a cattle herd from the Rio Grande to the unsettled grasslands of Montana in the 1870s. An epic of the last years of the open range.",
+    "coverId": "8376438",
+    "added": "2026-12-06"
+  },
+  {
     "id": "lucifers-hammer",
     "title": "Lucifer's Hammer",
     "author": "Larry Niven & Jerry Pournelle",
@@ -1345,6 +1362,21 @@
     "summary": "The possessed spread from world to world, unleashing the souls of the dead on the Confederation, while Joshua Calvert hunts down a scientist who created a planet-killing weapon.",
     "coverId": "286932",
     "added": "2026-10-31"
+  },
+  {
+    "id": "never-cry-wolf",
+    "title": "Never Cry Wolf",
+    "author": "Farley Mowat",
+    "authorSort": "Mowat, Farley",
+    "publisher": "Dell",
+    "year": "1963",
+    "isbn": "0-440-06299-3",
+    "price": "$0.95",
+    "format": "Mass-market paperback",
+    "notes": "Memoir.",
+    "summary": "Mowat is sent alone into the Canadian Arctic to prove that wolves are killing off the caribou, and spends a summer watching a wolf family that turns out to be nothing like the legend.",
+    "coverId": "13010189",
+    "added": "2026-12-06"
   },
   {
     "id": "night-without-end",
@@ -2438,6 +2470,21 @@
     "added": "2026-10-31"
   },
   {
+    "id": "the-last-battle",
+    "title": "The Last Battle",
+    "author": "Cornelius Ryan",
+    "authorSort": "Ryan, Cornelius",
+    "publisher": "Popular Library",
+    "year": "1966",
+    "isbn": "0-445-08381-6",
+    "price": "$1.95",
+    "format": "Mass-market paperback",
+    "notes": "Nonfiction.",
+    "summary": "The final weeks of the war in Europe in 1945, as Soviet armies close in on Berlin and the Western Allies halt at the Elbe, told through the soldiers, commanders and civilians caught up in the city's fall.",
+    "coverId": "6529242",
+    "added": "2026-12-06"
+  },
+  {
     "id": "the-last-frontier",
     "title": "The Last Frontier",
     "author": "Alistair MacLean",
@@ -2477,6 +2524,19 @@
     "summary": "A collection of MacLean's tales of the sea, mixing fiction and true accounts, including the story that launched his career and an account of the sinking of the Bismarck.",
     "coverId": "9549186",
     "added": "2026-10-31"
+  },
+  {
+    "id": "the-longest-day",
+    "title": "The Longest Day",
+    "author": "Cornelius Ryan",
+    "authorSort": "Ryan, Cornelius",
+    "publisher": "Fawcett Crest",
+    "year": "1959",
+    "format": "Mass-market paperback",
+    "notes": "Nonfiction. Crest no. R575 on spine.",
+    "summary": "D-Day, June 6, 1944, pieced together from interviews with hundreds of the people who were there, on both sides, from the first paratroopers dropped in the dark to the fight for the beaches.",
+    "coverId": "12818294",
+    "added": "2026-12-06"
   },
   {
     "id": "the-mechanical",
@@ -3161,6 +3221,20 @@
     "summary": "Rhys imagines the early life of Rochester's mad wife from Jane Eyre: Antoinette, a Creole heiress in post-slavery Jamaica, and her doomed marriage.",
     "coverId": "9269373",
     "added": "2026-10-31"
+  },
+  {
+    "id": "without-remorse",
+    "title": "Without Remorse",
+    "author": "Tom Clancy",
+    "authorSort": "Clancy, Tom",
+    "publisher": "HarperCollins",
+    "year": "1993",
+    "series": "John Clark",
+    "seriesNo": "1",
+    "format": "Paperback",
+    "summary": "In early-1970s Baltimore, ex-Navy SEAL John Kelly goes after the drug ring that preyed on a young woman he tried to save, while the Navy draws him into a secret plan to rescue prisoners of war from North Vietnam.",
+    "coverId": "7109956",
+    "added": "2026-12-06"
   },
   {
     "id": "world-walkers",
