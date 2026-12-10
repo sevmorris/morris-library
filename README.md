@@ -35,23 +35,8 @@ All values are strings. `id`, `title`, `author` and `added` are required.
 
 **List**, under the heading, shows one plain line per book instead of covers, and the
 choice is remembered on that device. **Download list** saves the whole catalog as a text
-file, by author, with copies, ebooks and read books marked, so it can be kept on a phone
-and read offline.
-
-## Read marks
-
-A book that has been read shows a small check in its cover's corner. The marks are kept
-apart from the catalog, in `docs/read.json`: a sorted list of book ids.
-
-They are ticked on the page itself. **Mark books as read**, at the foot of the page,
-asks for a GitHub token, after which every cover has a box in its corner. Each tick
-commits `read.json` to `main` through GitHub's API, and the site republishes about a
-minute later. Each tick is a Pages deployment too, which `prune-deployments` clears.
-
-The token needs only this repository, with **Contents: Read and write**; the dialog's
-link opens GitHub's form with that filled in, apart from choosing the repository. It is
-kept in the browser's local storage, which every `sevmorris.github.io` site shares, and
-sent only to `api.github.com`. **Stop** removes it from that device.
+file, by author, with copies and ebooks marked, so it can be kept on a phone and read
+offline.
 
 ## Licence
 
